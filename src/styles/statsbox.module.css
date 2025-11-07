@@ -1,0 +1,130 @@
+.statsbox,
+.WhiteStatsbox {
+  background: #fff;
+  box-shadow: 0px 0px 5px 1px rgba(0, 0, 0, 0.25);
+  border-radius: 5px;
+  color: #fff;
+  padding: 1% 1.15%;
+  width: calc(25% - 2vw);
+  margin: 5px 1vw;
+  font-size: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+}
+.statsbox h4,
+.WhiteStatsbox h4 {
+  line-height: normal;
+  text-align: center;
+  /* text-transform: uppercase; */
+  font-weight: 400;
+  /* white-space: nowrap; */
+  color: #2c363f;
+  margin: 10px;
+  margin-bottom: 5px;
+  font-size: 0.8rem;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 600;
+  max-width: 87%;
+}
+.statsbox h4 span,
+.WhiteStatsbox h4 span {
+  font-size: 0.8rem;
+  color: #c6061e;
+  margin-left: 3px;
+}
+
+.statsbox h4:last-of-type,
+.WhiteStatsbox h4:last-of-type {
+  color: #c6061e;
+}
+
+.statsboxTitle {
+  font-size: 1.3rem;
+}
+.statsboxValue {
+  font-size: 1.3rem !important;
+  font-weight: bold !important;
+}
+
+.WhiteStatsbox {
+  background-color: #fff;
+  border: 1px solid #c6061e;
+  box-shadow: 0px 0px 5px 1px rgba(0, 0, 0, 0.25);
+  border-radius: 5px;
+  color: #000000;
+  width: calc(50% - 20px);
+  margin: 10px;
+}
+.statsbox h4 img {
+  margin: auto 5px;
+}
+.statsbox_overlay_container {
+  position: absolute;
+  overflow: visible;
+  right: 0;
+  top: 10px;
+}
+.statsbox_overlay_container span {
+  position: absolute;
+  font-family: Arial, Helvetica, sans-serif;
+  text-transform: none;
+  text-align: justify;
+  color: #2c363f !important;
+  right: 100%;
+  top: 0;
+  background: #fff;
+  padding: 10px 20px;
+  border: 1px solid #c6061e;
+  border-radius: 5px;
+  width: 370px;
+  z-index: 9;
+}
+
+@media (max-width: 1300px) {
+  .statsboxTitle {
+    font-size: 1rem;
+  }
+}
+@media (max-width: 1200px) {
+  .statsbox h4,
+  .WhiteStatsbox h4 {
+    margin: 5px;
+  }
+  .statsboxTitle {
+    font-size: 0.8rem;
+  }
+  .statsbox h4,
+  .WhiteStatsbox h4 {
+    font-size: 0.65rem;
+  }
+}
+@media screen and (max-width: 999.9px) {
+  .statsbox,
+  .WhiteStatsbox {
+    display: flex !important;
+    background: #eae6e2;
+    mix-blend-mode: normal;
+    box-shadow: 0px 0px 3px 1px rgba(0, 0, 0, 0.25);
+    border-radius: 5px;
+    display: inline-block;
+    width: calc(50% - 10px);
+    margin: 5px;
+    padding: 15px 10px;
+  }
+  .statsbox_overlay_container span {
+    position: fixed;
+    overflow: visible;
+    right: 20px;
+    left: 20px;
+    top: 20px;
+    width: auto;
+    margin: 0;
+    z-index: 99;
+  }
+  .statsbox h4,
+  .WhiteStatsbox h4 {
+    text-transform: capitalize;
+  }
+}

@@ -1,0 +1,30 @@
+@font-face {
+  font-family: "AlumniSans";
+  src: url("/hellcats/fonts/AlumniSans-Black.ttf") format("truetype");
+  font-display: swap;
+  font-weight: bold;
+}
+@font-face {
+  font-family: "AlumniSans";
+  src: url("/hellcats/fonts/AlumniSans-Regular.ttf") format("truetype");
+  font-display: swap;
+  font-weight: 400;
+}
+@font-face {
+  font-family: "AlumniSans";
+  src: url("/hellcats/fonts/AlumniSans-SemiBold.ttf") format("truetype");
+  font-display: swap;
+  font-weight: 500;
+}
+@font-face {
+  font-family: "AlumniSans";
+  src: url("/hellcats/fonts/AlumniSans-Bold.ttf") format("truetype");
+  font-display: swap;
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "AkiraExpanded";
+  src: url("/hellcats/fonts/AkiraExpanded.otf") format("opentype");
+  font-display: swap;
+}

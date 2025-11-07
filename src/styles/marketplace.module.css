@@ -1,0 +1,15 @@
+.marketPlaceStatsbox{
+  width: 100%;
+  margin: 0;
+}
+.marketPlaceStatsbox h4{
+  margin-bottom: 0.5rem;
+}
+.marketPlaceStatsbox h4,
+.marketPlaceStatsbox h5 {
+  font-family: Arial, Helvetica, sans-serif !important;
+}
+
+.noItems{
+  padding: 15px;
+}

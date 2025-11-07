@@ -1,0 +1,11 @@
+div .Staking_container {
+  padding: 0 50px 50px !important;
+}
+
+
+
+@media screen and (max-width: 999.9px) {
+  div .Staking_container {
+    padding: 10px !important;
+  }
+}

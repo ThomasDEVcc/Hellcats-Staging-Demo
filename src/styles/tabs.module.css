@@ -1,0 +1,387 @@
+.tabContainer {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+.tabHead {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  background: #eae6e2;
+  box-shadow: 0px 0px 3px 1px rgba(0, 0, 0, 0.25);
+  padding: 30px 0;
+  min-height: 60vh;
+  /* max-height: 60vh; */
+  margin-right: 20px;
+  max-width: 30%;
+}
+.tabHead div {
+  margin: 8px -2px 8px 0;
+}
+.tabHead a {
+  display: flex;
+  align-items: flex-end;
+  padding: 12px 19px;
+  padding-right: 5vw;
+}
+.tabHead a h5 {
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  margin: 0;
+  padding-left: 11px;
+  white-space: nowrap;
+}
+.tabHead a span {
+  display: block;
+  width: 20px !important;
+  height: 20px;
+  position: relative;
+  filter: brightness(0) saturate(100%) invert(18%) sepia(3%) saturate(3993%) hue-rotate(168deg) brightness(92%) contrast(88%);
+}
+.tabBody {
+  background: #eae6e2;
+  box-shadow: 0px 0px 3px 1px rgba(0, 0, 0, 0.25);
+  width: 100%;
+  padding: 1.5rem 2rem 0.8rem;
+  max-width: 85%;
+}
+.tabBody > div {
+  height: 100%;
+}
+.tabBody h5 {
+  line-height: normal;
+  font-weight: bold;
+  padding-bottom: 5px;
+}
+
+.dashboardContainers:not(:last-child) {
+  margin-bottom: 30px;
+}
+.dashboardContainers:first-of-type {
+  margin-top: 20px;
+}
+.noRecentPurchases {
+  background: #ffffff;
+  box-shadow: 0px 0px 3px 1px rgba(0, 0, 0, 0.25);
+  border-radius: 5px;
+  padding: 25px;
+  min-height: 257px;
+  margin-top: 5px;
+}
+.noRecentPurchases p {
+  text-align: left;
+  margin: 0;
+}
+
+.searchFormStaking {
+  margin-bottom: 5px;
+  padding: 0 calc(1vw + 10px) 0 1vw;
+  display: flex;
+  justify-content: space-between;
+}
+.searchFormStaking button {
+  background-color: #fff;
+  display: inline-flex;
+  align-items: center;
+  padding: 8px;
+  margin-left: 15px;
+  box-shadow: 0px 0px 2px 1px rgba(0, 0, 0, 0.11);
+  border-radius: 5px;
+  
+}
+.searchFormStaking button img {
+  margin-right: 3px !important;
+}
+.searchFormStaking > div:first-of-type {
+  background-color: white;
+  position: relative;
+  box-shadow: 0px 0px 2px 1px rgba(0, 0, 0, 0.11);
+  padding: 0 10px;
+  border-radius: 5px;
+  vertical-align: middle;
+  display: inline-flex;
+  align-items: center;
+}
+.searchFormStaking input::placeholder {
+  color: #000;
+  padding: 4px 0;
+}
+.searchFormStaking input {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  max-width: 100%;
+}
+.FilterContainer {
+  position: relative;
+}
+.FilterContainer > form {
+  position: absolute;
+  left: 15px;
+  top: calc(100% + 15px);
+  display: flex;
+  background-color: #fff;
+  flex-direction: column;
+  box-shadow: 0px 0px 2px 1px rgba(0, 0, 0, 0.11);
+  border-radius: 5px;
+  padding: 5px 8px;
+  z-index: 60;
+}
+.FilterContainer label {
+  font-size: 14px;
+  line-height: 14px;
+  margin: 5px 0;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+}
+.FilterContainer input {
+  display: none;
+}
+.FilterContainer span {
+  border: 1px solid #c6061e;
+  border-radius: 3px;
+  width: 17px;
+  height: 17px;
+  display: inline-block;
+  margin-right: 8px;
+  position: relative;
+}
+.FilterContainer input:checked + span {
+  background-color: #c6061e;
+}
+.FilterContainer input:checked + span:before {
+  content: "✔";
+  color: #fff;
+  position: absolute;
+  left: 0;
+  right: 0;
+  margin: auto;
+  top: 0;
+  bottom: 0;
+  text-align: center;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.emptyWallet {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100%;
+  max-width: 80%;
+  margin: 0 auto;
+}
+.emptyWallet h2 {
+  color: #c6061e;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  text-align: center;
+  line-height: 150%;
+  margin: 20px auto;
+  max-width: 600px;
+}
+.emptyWallet h5 {
+  color: rgba(0, 0, 0, 0.9);
+  text-align: center;
+  margin: 0 0 1.5rem;
+  font-family: Arial, Helvetica, sans-serif;
+  max-width: 600px;
+}
+.emptyWallet a {
+  text-align: center;
+  text-transform: uppercase;
+  color: #ffffff;
+  background: #c6061e;
+  border-radius: 5px;
+  padding: 12px 23px;
+  font-size: 0.7rem;
+  margin: 10px;
+  font-family: AkiraExpanded;
+  min-width: 200px;
+  display: inline-block;
+}
+.emptyWallet > div{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.select {
+  height: 50px;
+  overflow: hidden;
+  width: 300px;
+  max-width: 90%;
+  display: block;
+  background: #ffffff;
+  box-shadow: 0px 0px 5px 1px rgba(0, 0, 0, 0.25);
+  border-radius: 5px;
+  position: absolute;
+  left: 0;
+  right: 0;
+  margin: 20px auto;
+  z-index: 49;
+  padding: 10px 15px;
+  top: 0;
+}
+.select.MobileMenuVisible {
+  height: fit-content;
+}
+.select::after {
+  content: "";
+  width: 16px;
+  height: 10px;
+  background-image: url("https://hellcatsnft.com/images/staking/downArrow.png");
+  position: absolute;
+  right: 15px;
+  top: 20px;
+  margin: auto;
+}
+.select div {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 10px;
+  line-height: 30px;
+  margin: 30px auto;
+}
+.select div:first-of-type {
+  margin-top: 0px;
+}
+
+.select div:last-of-type {
+  margin-bottom: 15px;
+}
+
+.select div span {
+  display: flex;
+  align-items: center;
+}
+.select h5 {
+  font-family: AlumniSans;
+  font-weight: 500;
+  font-size: 1.5rem;
+  line-height: 30px;
+  margin: auto 10px;
+  margin-bottom: -5px;
+}
+.stakeAllMobile {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin: auto;
+  z-index: 60;
+  background-color: #fff;
+  padding: 10px;
+}
+.stakeAllMobile button {
+  max-width: 90%;
+}
+.stakeAllDesktopContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding-right: 0.8vw;
+}
+.stakeAllDesktopContainer p {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #c6061e;
+  text-transform: none !important;
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+.stakeAllDesktopContainer button {
+  max-width: calc(25% - 1.6vw);
+  margin: 0;
+  font-size: 0.8rem;
+  font-family: AkiraExpanded;
+  letter-spacing: 0.1rem;
+}
+.latestPurchasesContainer {
+  overflow: hidden auto;
+}
+.dashboardContainers h4:first-of-type {
+  font-family: AkiraExpanded;
+  font-size: 0.69rem;
+}
+.dashboardContainers > div > div > div {
+  padding-bottom: 10px !important;
+}
+
+@media (max-width: 1340px) {
+  .stakeAllDesktopContainer button {
+    max-width: 31% !important;
+    margin-right: 8px;
+  }
+}
+@media (max-width: 1200px) {
+  .tabBody h5 {
+    margin: 0;
+  }
+}
+@media screen and (max-width: 999.9px) {
+  .tabBody {
+    max-width: 100%;
+    margin-top: 80px;
+    padding: 0;
+    background: #fff;
+    box-shadow: none;
+    padding: 0 15px 60px;
+  }
+  .dashboardContainers {
+    width: 100%;
+  }
+  .dashboardContainers:last-of-type > div {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow: auto;
+  }
+
+  .emptyWallet {
+    text-align: center;
+    max-width: 100%;
+    margin: 20px auto;
+  }
+
+  .emptyWallet h2 {
+    font-size: 2rem;
+  }
+  .emptyWallet h2 {
+    font-size: 1.2rem;
+  }
+  .emptyWallet h5 {
+    font-size: 1rem;
+  }
+
+  .searchFormStaking {
+    margin: 20px auto;
+    display: flex;
+    padding: 0 5px;
+  }
+  .searchFormStaking div:first-of-type {
+    max-width: 30vw;
+  }
+  .searchFormStaking div:last-of-type {
+    min-width: 210px;
+    text-align: right;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .searchFormStaking{
+    zoom: 0.8;
+  }
+  .searchFormStaking div:first-of-type {
+    max-width: 27vw;
+  }
+  .searchFormStaking div:last-of-type {
+    min-width: unset;
+  }
+  .select {
+    width: 250px;
+  }
+}

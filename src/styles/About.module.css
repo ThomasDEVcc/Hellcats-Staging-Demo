@@ -1,0 +1,654 @@
+.trouble_item {
+  padding: 10px;
+  box-shadow: 0px 0px 3px 1px rgba(0, 0, 0, 0.11);
+  border-radius: 5px;
+  margin: 10px;
+}
+
+.trouble_item img,
+.trouble_item span {
+  width: 100% !important;
+  height: auto;
+}
+
+.trouble_section {
+  max-width: 1800px;
+  margin: 0 auto;
+}
+
+.trouble_section p {
+  margin-bottom: 0;
+}
+
+.trouble_slider {
+  margin-top: 2rem;
+  max-width: 2000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media screen and (max-width: 999.9px) and (min-width: 769px) {
+  .team_grid section > div {
+    min-width: 187px !important;
+  }
+}
+
+@media (min-width: 769px) {
+  .trouble_section * {
+    text-align: left;
+  }
+
+  .trouble_item img {
+    filter: grayscale(1);
+  }
+
+  .page_heading h1 {
+    position: relative;
+    margin-bottom: 0 !important;
+  }
+
+  .page_heading h1:before {
+    content: "";
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    height: 6px;
+    width: 20px;
+    background-color: #fff;
+  }
+
+  .clubhouse_indicators {
+    position: fixed;
+    left: 50px;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+    height: fit-content;
+  }
+
+  .clubhouse_indicators ul {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .clubhouse_indicators a {
+    display: block;
+    width: 4px;
+    height: 80px;
+    max-height: 3vw;
+    margin-top: 20px;
+    background-color: #bdbdbd;
+  }
+
+  .clubhouse_indicators li.clubhouse_indicator,
+  .clubhouse_indicators li:hover {
+    background-color: #000000;
+    opacity: 0.9;
+    opacity: 1;
+  }
+
+  .team_grid section {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 20px auto 100px;
+    width: fit-content;
+    max-width: 1800px;
+    margin: 0 -15px;
+  }
+
+  .team_grid section::after {
+    content: "";
+    flex: auto;
+  }
+
+  .team_grid section > div {
+    padding: 15px;
+    max-width: 20%;
+    min-width: 200px;
+  }
+
+  .team_grid section > div > div {
+    margin: 0;
+    height: 100%;
+  }
+
+  .trouble_slider > div > div > div > div:nth-child(2) img {
+    transform: rotate(23deg);
+  }
+
+  .trouble_slider > div > div > div > div:nth-child(1) img,
+  .trouble_slider > div > div > div > div:nth-child(2) img {
+    width: 100%;
+    height: auto;
+    max-width: 424px;
+  }
+
+  .trouble_slider > div > div > div > div:nth-child(3) img {
+    height: 100%;
+    width: auto;
+  }
+}
+
+@media screen and (min-width: 2000px) {
+  .large_fullwidth_image_container {
+    text-align: center;
+  }
+
+  .large_fullwidth_image_container img {
+    max-width: 2000px;
+  }
+}
+
+@media (max-width: 1200px) and (min-width: 769px) {
+  .trouble_item {
+    padding: 5px;
+  }
+
+  .team_grid > div {
+    width: 47%;
+    margin: 1.5%;
+  }
+
+  .page_heading h1 {
+    font-size: 3rem;
+  }
+}
+
+/** v2 **/
+/* .about_page_top {
+  padding-top: 4vw;
+} */
+.horizontal_text_slider {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  margin: 5rem auto !important;
+  max-width: unset !important;
+  padding: 0 !important;
+}
+
+.partners_container::before,
+.partners_container::after,
+.horizontal_text_slider::before,
+.horizontal_text_slider::after {
+  content: "";
+  position: absolute;
+  left: -1.5rem;
+  right: -1.5rem;
+  background-color: #c6061e;
+  height: 4px;
+  width: auto;
+}
+
+.horizontal_text_slider::after {
+  top: 100%;
+}
+
+.horizontal_text_slider div {
+  overflow: hidden;
+  margin: 0 -1.5rem;
+  height: 100%;
+  padding: 0.8rem 0;
+}
+
+.horizontal_text_slider div div {
+  display: inline-block;
+  white-space: nowrap;
+  animation: floatText 60s infinite linear;
+  color: #2c363f;
+  font-weight: 600;
+  margin: 20px 0;
+  font-size: 13vw;
+  line-height: 10vw;
+  letter-spacing: 1vw;
+  padding-left: 110%;
+}
+
+.horizontal_text_slider div span {
+  color: #c6061e;
+  margin-right: 50vw;
+}
+
+.vision_item div {
+  background: #eae6e2;
+  border-radius: 5px;
+  text-align: center;
+  padding: 15px;
+  margin: auto;
+}
+
+.vision_item h1,
+.vision_item h2 {
+  color: #c6061e;
+  margin: 0 auto;
+}
+
+.vision_item h1 {
+  font-size: 2.5rem;
+  margin-top: 15px;
+}
+
+.vision_item h2 {
+  font-size: 1.8rem;
+}
+
+.team_container {
+  margin-top: 5rem;
+  margin-bottom: 4rem;
+}
+
+.team_slider {
+  margin: -30px 0 50px;
+}
+
+.team_member {
+  background: #ffffff;
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.team_member img {
+  height: auto;
+  width: 100%;
+}
+
+.team_member img + img {
+  position: absolute;
+  opacity: 0;
+}
+
+.team_member div {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  color: #fff;
+  border-radius: 5px;
+  padding: 13px;
+}
+
+.team_member div span {
+  position: absolute;
+  bottom: 15px;
+  padding-right: 15px;
+}
+
+.team_member h4 {
+  margin: 5px 0 5px;
+  font-size: 1.2rem;
+  line-height: 1.1rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.team_member h5 {
+  font-weight: 500;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.partners_container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.partners_container > div {
+  margin-top: 5rem;
+  padding: 2rem 0;
+}
+
+.partners_container > div div {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.partners_container > div div img {
+  max-width: 35vw;
+  height: auto;
+}
+
+.partners_container p {
+  max-width: 555px;
+}
+
+.accordion_class {
+  margin-top: 2rem;
+  margin-bottom: 5%;
+}
+.accordion_class > div:last-child div {
+  border-bottom: none;
+}
+
+.accordion_class,
+.accordion_class * {
+  background-color: transparent !important;
+  box-shadow: none !important;
+  border-left: none;
+  border-top: none !important;
+  border-right: none;
+  text-align: left;
+}
+
+.accordion_class button:after {
+  filter: brightness(0) saturate(100%) invert(10%) sepia(89%) saturate(5524%) hue-rotate(347deg) brightness(92%)
+    contrast(100%);
+}
+
+.accordion_class button {
+  color: #c6061e !important;
+  position: static;
+}
+
+.accordion_body {
+  padding-top: 0;
+}
+
+.accordion_body span {
+  max-width: 640px;
+  display: block;
+  line-height: 1.2rem;
+}
+
+.faq_container {
+  margin-top: 4rem;
+}
+
+.page_heading h1 {
+  margin: 2rem auto 2.5rem;
+}
+
+.vision_item_image_container {
+  min-height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@keyframes floatText {
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+.large_fullwidth_image {
+  width: 100%;
+  margin-bottom: -5px;
+  height: auto;
+}
+
+.about_page,
+.faq_container {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.faq_container a {
+  font-weight: 600;
+}
+
+@media screen and (min-width: 769px) {
+  .partners_container p {
+    margin-left: 0;
+  }
+  .horizontal_text_slider {
+    margin-bottom: 0 !important;
+  }
+  .about_page > div {
+    padding-left: 4vw;
+    padding-right: 2vw;
+    max-width: 2000px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 4vw;
+  }
+
+  .about_page .trouble_section,
+  .about_page .team_container,
+  .about_page .faq_container {
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  .trouble_section h2,
+  .team_container h2,
+  .faq_container h2 {
+    padding-top: 4vw;
+  }
+
+  .faq_container > div {
+    background: rgba(234, 230, 226, 0.49);
+  }
+
+  .faq_container h3 {
+    color: #c6061e;
+  }
+
+  .faq_container p {
+    font-family: Arial, Helvetica, sans-serif;
+    opacity: 0.9;
+    max-width: 780px !important;
+  }
+
+  .partners_container > div {
+    background: #eae6e2;
+    border-radius: 5px;
+  }
+
+  .partners_container div {
+    display: flex;
+    padding: 1% 2% 1% 5%;
+  }
+
+  .partners_container div > * {
+    width: 50%;
+  }
+
+  .partners_container div img {
+    width: 40% !important;
+    height: auto !important;
+    max-width: 200px;
+  }
+
+  .partners_container div span * {
+    text-align: left !important;
+  }
+
+  .partners_container::before,
+  .partners_container::after {
+    display: none;
+  }
+
+  .vision_item_image_container {
+    height: 400px;
+  }
+
+  .team_container {
+    max-width: 1800px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .team_member div:not(:hover) {
+    opacity: 0;
+    transition: 0.2s linear;
+  }
+
+  .faq_container *,
+  .team_container h2,
+  .team_container p,
+  .about_page_top *,
+  .page_heading {
+    text-align: left !important;
+  }
+
+  .faq_container p,
+  .trouble_section p {
+    margin-left: 0;
+    max-width: 700px;
+  }
+
+  .team_container p {
+    margin-left: 0;
+    max-width: 800px;
+  }
+
+  .clubhouse_indicators {
+    left: 2vw;
+  }
+
+  .about_page_top {
+    padding-left: 4vw;
+    max-width: 2000px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .about_page_top > div:first-of-type {
+    width: 40%;
+  }
+
+  .about_images_container {
+    width: 60%;
+    /* min-width: 1000px; */
+    padding-left: 2%;
+    display: flex;
+  }
+
+  .about_images_container div:nth-child(2),
+  .about_images_container div:nth-child(4) {
+    margin-top: 8%;
+  }
+
+  .about_images_container div {
+    margin: 1%;
+    border-radius: 5px;
+    overflow: hidden;
+  }
+
+  .about_images_container div img {
+    transform: scale(1.1);
+    width: 100%;
+    height: auto;
+  }
+
+  .vision_item div {
+    background: transparent;
+  }
+
+  .vision_item p {
+    max-width: 60vw;
+  }
+}
+
+@media screen and (max-width: 1150px) {
+  .about_page_top {
+    flex-wrap: wrap;
+    flex-direction: column;
+  }
+  .about_page_top p {
+    padding: 0 17px;
+  }
+
+  .about_page_top > div {
+    width: 100% !important;
+  }
+
+  .about_images_container {
+    justify-content: center;
+    padding-right: calc(4vw);
+  }
+}
+
+@media screen and (max-width: 768.9px) {
+  .partners_container p {
+    padding-left: 25px;
+    padding-right: 25px;
+  }
+  .accordion_class {
+    margin-bottom: 8%;
+    padding: 0 22px;
+  }
+  .team_member h5 {
+    font-weight: 600;
+  }
+
+  .page_heading h1 {
+    font-size: 1.9rem;
+    margin: 1rem auto;
+  }
+
+  .vision_item img {
+    max-height: 280px !important;
+    max-width: 95%;
+    width: auto;
+    height: auto;
+  }
+
+  .horizontal_text_slider div div {
+    font-size: 4rem !important;
+  }
+
+  .trouble_section h2 {
+    margin-top: 0;
+  }
+
+  .team_member {
+    width: 100%;
+  }
+
+  .faq_container {
+    margin-left: -1.5rem;
+    margin-right: -1.5rem;
+  }
+
+  .faq_container,
+  .faq_container * {
+    outline: none;
+    border: none;
+  }
+
+  .about_page {
+    padding-bottom: 0;
+  }
+}
+
+@media (hover: hover) {
+  @media screen and (min-width: 769px) {
+    .about_images_container div img:hover {
+      transform: scale(1);
+    }
+  }
+
+  .team_member:hover img:first-child {
+    opacity: 0;
+    transition: 1.5s linear;
+  }
+
+  .team_member:hover img + img {
+    opacity: 1;
+    transition: 0.2s linear;
+  }
+}
+@media (hover: none) {
+  .team_member img:first-child {
+    opacity: 1 !important;
+  }
+  .team_member img + img {
+    opacity: 0;
+  }
+}
+
+@media (pointer: coarse) {
+  .team_member img {
+    opacity: 1;
+    transition: 0.2s linear;
+  }
+
+  .team_member div {
+    opacity: 1 !important;
+  }
+}

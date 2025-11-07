@@ -1,0 +1,118 @@
+.container {
+  padding: 0 2rem;
+}
+
+.double_trouble {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding-bottom: 0;
+  color: #fff;
+  text-align: center;
+}
+
+.homepage_desktop_image {
+  position: fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  bottom: 0;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.homepage_desktop_image:before{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #790715;
+  opacity: 0.52;
+}
+
+.homepage_desktop_image h1 {
+  text-transform: uppercase;
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 8vw;
+  margin: 10px auto;
+  text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+.homepage_desktop_image h1 span{
+  white-space: nowrap;
+}
+.homepage_desktop_image h3 {
+  font-family: "Arial";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 3vw;
+  margin: 10px auto;
+  text-align: center;
+  color: #ffffff;
+  text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+.homepage_desktop_image h3 + a {
+  background: #ffffff;
+  border-radius: 45px;
+  font-family: "Arial";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 2vw;
+  text-align: center;
+  color: #2c363f;
+  padding: min(3vw, 15px) min(8vw, 50px);
+  box-shadow: 0px 2px 20px #C6061E;
+  margin-top: 20px;
+}
+.homepage_mobile_image > * {
+  min-height: 100% !important;
+  width: auto;
+  height: auto;
+  display: inline;
+  text-align: center;
+  margin: auto;
+}
+
+.homepage_mobile_image {
+  display: block;
+  top: 94px;
+  min-width: 100%;
+  min-height: 100%;
+  margin-left: -2.5rem;
+  margin-right: -2.5rem;
+}
+.homepage_mobile_image > * {
+  position: relative;
+  min-width: 100%;
+  height: auto;
+}
+
+@media screen and (min-width: 1800px) {
+  .homepage_mobile_image > *,
+  .homepage_desktop_image > * {
+    min-width: 100vw;
+  }
+}
+@media screen and (max-width: 500px) {
+  .homepage_desktop_image h1 {
+    font-size: 15vw;
+  }
+  .homepage_desktop_image h3 {
+    font-size: 1.5rem;
+    margin: 15px auto;
+    padding: 0 10px;
+  }
+  .homepage_desktop_image h3 + a {
+    font-weight: 700;
+    font-size: 1.5rem;
+    padding: 15px 50px;
+    width: 80%;
+    display: block;
+    margin-top: 20px;
+  }
+}
